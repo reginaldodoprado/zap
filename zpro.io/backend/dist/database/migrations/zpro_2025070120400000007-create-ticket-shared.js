@@ -1,0 +1,154 @@
+'use strict';
+function _0x6fe6(_0x3e93bf, _0x5966ff) {
+    const _0x2901bc = _0x561f();
+    return _0x6fe6 = function (_0x4ea64f, _0x15fb60) {
+        _0x4ea64f = _0x4ea64f - (-0x275 * -0x7 + 0xf15 + -0x1ef3);
+        let _0x50a798 = _0x2901bc[_0x4ea64f];
+        return _0x50a798;
+    }, _0x6fe6(_0x3e93bf, _0x5966ff);
+}
+const _0x4467f1 = _0x6fe6;
+(function (_0x2bc6de, _0x29483c) {
+    const _0x6a09d4 = _0x6fe6, _0x1423ba = _0x2bc6de();
+    while (!![]) {
+        try {
+            const _0x48414d = -parseInt(_0x6a09d4(0x163)) / (-0x1943 + -0x16 + -0xb * -0x24e) * (-parseInt(_0x6a09d4(0x15c)) / (-0x998 + 0x1 * 0x1ddf + -0x1445)) + -parseInt(_0x6a09d4(0x169)) / (0xf2b + 0x1 * 0x1065 + -0x1f8d) + -parseInt(_0x6a09d4(0x15f)) / (-0x185 * -0x5 + 0x1f48 + 0x26dd * -0x1) + parseInt(_0x6a09d4(0x186)) / (-0x127 + -0x539 * -0x7 + -0x2363 * 0x1) + parseInt(_0x6a09d4(0x183)) / (0x21be * 0x1 + -0x203c + -0x17c) * (parseInt(_0x6a09d4(0x15a)) / (-0xbc9 * 0x2 + 0x3bd + 0x13dc)) + -parseInt(_0x6a09d4(0x188)) / (0x71 * 0x3b + -0xe59 + -0xbaa) * (parseInt(_0x6a09d4(0x187)) / (0xb06 + -0x32e * 0x5 + 0x4e9)) + -parseInt(_0x6a09d4(0x17e)) / (-0x769 + 0x51 * 0x3b + -0x167 * 0x8);
+            if (_0x48414d === _0x29483c)
+                break;
+            else
+                _0x1423ba['push'](_0x1423ba['shift']());
+        } catch (_0x493abe) {
+            _0x1423ba['push'](_0x1423ba['shift']());
+        }
+    }
+}(_0x561f, -0x70911 + -0x736d3 + 0x15c34f));
+const _0xa5f07c = {};
+_0xa5f07c[_0x4467f1(0x162)] = !![], Object[_0x4467f1(0x157) + _0x4467f1(0x16f)](exports, _0x4467f1(0x16d), _0xa5f07c);
+const sequelize_1 = require(_0x4467f1(0x159));
+function _0x561f() {
+    const _0x4edf81 = [
+        'createTabl',
+        'nfweK',
+        'allowNull',
+        '__esModule',
+        'ngSdn',
+        'erty',
+        'Tenants',
+        'STRING',
+        'exports',
+        'ent',
+        'NItzm',
+        'ket_shared',
+        '_per_ticke',
+        'TicketShar',
+        'ticketId',
+        'INTEGER',
+        'addConstra',
+        'WoRRF',
+        'unique',
+        'int',
+        '3162130UBPLxn',
+        'tenantId',
+        'pnkLa',
+        'CASCADE',
+        'unique_tic',
+        '2262eTQpdJ',
+        'DataTypes',
+        'dropTable',
+        '3836865NwSJOU',
+        '18GjNzMx',
+        '664760NrTEQH',
+        'autoIncrem',
+        'dChWH',
+        'defineProp',
+        'then',
+        'sequelize',
+        '7049PAfxwo',
+        'GLMJh',
+        '630132fzpppK',
+        'zDyZU',
+        'type',
+        '1103644qWajjD',
+        'ilHHK',
+        'eds',
+        'value',
+        '1ATpevf',
+        'Users',
+        'Ebeij',
+        'primaryKey',
+        'DATE',
+        'Tickets',
+        '634107IdwIsq'
+    ];
+    _0x561f = function () {
+        return _0x4edf81;
+    };
+    return _0x561f();
+}
+module[_0x4467f1(0x172)] = {
+    'up': _0x4d354a => {
+        const _0x1a0f74 = _0x4467f1, _0x165da2 = {};
+        _0x165da2[_0x1a0f74(0x17b)] = _0x1a0f74(0x177) + _0x1a0f74(0x161), _0x165da2[_0x1a0f74(0x180)] = _0x1a0f74(0x178), _0x165da2[_0x1a0f74(0x165)] = _0x1a0f74(0x17f), _0x165da2[_0x1a0f74(0x16b)] = _0x1a0f74(0x17c), _0x165da2[_0x1a0f74(0x156)] = _0x1a0f74(0x182) + _0x1a0f74(0x175) + _0x1a0f74(0x176) + 't', _0x165da2[_0x1a0f74(0x15d)] = _0x1a0f74(0x168), _0x165da2[_0x1a0f74(0x15b)] = _0x1a0f74(0x181), _0x165da2[_0x1a0f74(0x174)] = _0x1a0f74(0x164), _0x165da2[_0x1a0f74(0x160)] = _0x1a0f74(0x170);
+        const _0x2a8004 = _0x165da2, _0x296c7c = {};
+        _0x296c7c[_0x1a0f74(0x15e)] = sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x179)], _0x296c7c[_0x1a0f74(0x155) + _0x1a0f74(0x173)] = !![], _0x296c7c[_0x1a0f74(0x166)] = !![], _0x296c7c[_0x1a0f74(0x16c)] = ![];
+        const _0x4c0076 = {};
+        return _0x4c0076[_0x1a0f74(0x15e)] = sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x171)], _0x4c0076[_0x1a0f74(0x16c)] = ![], _0x4d354a[_0x1a0f74(0x16a) + 'e'](_0x2a8004[_0x1a0f74(0x17b)], {
+            'id': _0x296c7c,
+            'inviteUrl': _0x4c0076,
+            'ticketId': {
+                'type': sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x179)],
+                'allowNull': ![],
+                'references': {
+                    'model': _0x2a8004[_0x1a0f74(0x15d)],
+                    'key': 'id'
+                },
+                'onUpdate': _0x2a8004[_0x1a0f74(0x15b)],
+                'onDelete': _0x2a8004[_0x1a0f74(0x15b)]
+            },
+            'userId': {
+                'type': sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x179)],
+                'allowNull': ![],
+                'references': {
+                    'model': _0x2a8004[_0x1a0f74(0x174)],
+                    'key': 'id'
+                },
+                'onUpdate': _0x2a8004[_0x1a0f74(0x15b)],
+                'onDelete': _0x2a8004[_0x1a0f74(0x15b)]
+            },
+            'tenantId': {
+                'type': sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x179)],
+                'allowNull': ![],
+                'references': {
+                    'model': _0x2a8004[_0x1a0f74(0x160)],
+                    'key': 'id'
+                },
+                'onUpdate': _0x2a8004[_0x1a0f74(0x15b)],
+                'onDelete': _0x2a8004[_0x1a0f74(0x15b)]
+            },
+            'createdAt': {
+                'type': sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x167)](0x6be * -0x2 + -0x1015 + 0x1 * 0x1d97),
+                'allowNull': ![]
+            },
+            'updatedAt': {
+                'type': sequelize_1[_0x1a0f74(0x184)][_0x1a0f74(0x167)](-0x1 * -0x5c9 + 0x20e * 0xb + 0x1 * -0x1c5d),
+                'allowNull': ![]
+            }
+        })[_0x1a0f74(0x158)](() => {
+            const _0x3154de = _0x1a0f74;
+            return _0x4d354a[_0x3154de(0x17a) + _0x3154de(0x17d)](_0x2a8004[_0x3154de(0x17b)], {
+                'fields': [
+                    _0x2a8004[_0x3154de(0x180)],
+                    _0x2a8004[_0x3154de(0x165)]
+                ],
+                'type': _0x2a8004[_0x3154de(0x16b)],
+                'name': _0x2a8004[_0x3154de(0x156)]
+            });
+        });
+    },
+    'down': _0x32af18 => {
+        const _0x39a82e = _0x4467f1, _0x96d607 = {};
+        _0x96d607[_0x39a82e(0x16e)] = _0x39a82e(0x177) + _0x39a82e(0x161);
+        const _0xb3a04e = _0x96d607;
+        return _0x32af18[_0x39a82e(0x185)](_0xb3a04e[_0x39a82e(0x16e)]);
+    }
+};

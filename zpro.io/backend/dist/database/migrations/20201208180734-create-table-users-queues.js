@@ -1,0 +1,114 @@
+'use strict';
+const _0x447513 = _0x25f4;
+(function (_0x920f85, _0x526b4f) {
+    const _0x291b04 = _0x25f4, _0x5767cd = _0x920f85();
+    while (!![]) {
+        try {
+            const _0x2aa1e1 = -parseInt(_0x291b04(0x1b4)) / (-0xc9e + 0x345 + 0x95a) * (-parseInt(_0x291b04(0x1ab)) / (0x6a3 * 0x4 + -0x4d * -0x23 + -0x2511)) + -parseInt(_0x291b04(0x1b0)) / (-0xcd * -0x2 + 0x2323 + -0x1 * 0x24ba) + -parseInt(_0x291b04(0x1a9)) / (-0x16ce + 0x2 * 0xf2e + -0x78a) * (parseInt(_0x291b04(0x1a2)) / (-0x1 * 0x76d + 0x1015 * 0x1 + -0x8a3)) + parseInt(_0x291b04(0x1ac)) / (0x20ca + 0x1a1c + 0x13a0 * -0x3) * (parseInt(_0x291b04(0x19d)) / (-0x1ca3 * -0x1 + -0x1 * 0x219e + 0x502)) + parseInt(_0x291b04(0x1a5)) / (0x16b2 * 0x1 + -0x49 * 0x31 + -0x8b1 * 0x1) + -parseInt(_0x291b04(0x1bd)) / (0x22e9 * -0x1 + 0x2 * 0xf3d + 0xb * 0x68) + parseInt(_0x291b04(0x1bb)) / (0x152f + 0x6d6 + -0x1bfb);
+            if (_0x2aa1e1 === _0x526b4f)
+                break;
+            else
+                _0x5767cd['push'](_0x5767cd['shift']());
+        } catch (_0x45d245) {
+            _0x5767cd['push'](_0x5767cd['shift']());
+        }
+    }
+}(_0x3ca0, -0x5 * -0x51fb + -0x13d87 + 0xa9794));
+const _0x367c43 = {};
+function _0x25f4(_0x36b472, _0x52c335) {
+    const _0x4632d4 = _0x3ca0();
+    return _0x25f4 = function (_0x4c14d2, _0x2790f5) {
+        _0x4c14d2 = _0x4c14d2 - (-0x6 * 0x403 + 0x2c8 * 0x4 + 0xe8e);
+        let _0x8f3085 = _0x4632d4[_0x4c14d2];
+        return _0x8f3085;
+    }, _0x25f4(_0x36b472, _0x52c335);
+}
+_0x367c43[_0x447513(0x1ae)] = !![], Object[_0x447513(0x19e) + _0x447513(0x1a8)](exports, _0x447513(0x1a4), _0x367c43);
+const sequelize_1 = require(_0x447513(0x1b8));
+module[_0x447513(0x1a1)] = {
+    'up': _0x2ea31a => {
+        const _0x2ed169 = _0x447513, _0x564964 = {};
+        _0x564964[_0x2ed169(0x19c)] = _0x2ed169(0x1a3) + 's', _0x564964[_0x2ed169(0x1be)] = _0x2ed169(0x1a7), _0x564964[_0x2ed169(0x1b2)] = _0x2ed169(0x1b6), _0x564964[_0x2ed169(0x1a0)] = _0x2ed169(0x1b7);
+        const _0x26e6a8 = _0x564964, _0x45f3d0 = {};
+        return _0x45f3d0[_0x2ed169(0x1aa)] = sequelize_1[_0x2ed169(0x1b5)][_0x2ed169(0x1b1)], _0x45f3d0[_0x2ed169(0x1bc)] = !![], _0x45f3d0[_0x2ed169(0x1b9) + _0x2ed169(0x1a6)] = !![], _0x45f3d0[_0x2ed169(0x1b3)] = ![], _0x2ea31a[_0x2ed169(0x19f) + 'e'](_0x26e6a8[_0x2ed169(0x19c)], {
+            'id': _0x45f3d0,
+            'queueId': {
+                'type': sequelize_1[_0x2ed169(0x1b5)][_0x2ed169(0x1b1)],
+                'references': {
+                    'model': _0x26e6a8[_0x2ed169(0x1be)],
+                    'key': 'id'
+                },
+                'onUpdate': _0x26e6a8[_0x2ed169(0x1b2)],
+                'onDelete': _0x26e6a8[_0x2ed169(0x1b2)],
+                'allowNull': ![]
+            },
+            'userId': {
+                'type': sequelize_1[_0x2ed169(0x1b5)][_0x2ed169(0x1b1)],
+                'references': {
+                    'model': _0x26e6a8[_0x2ed169(0x1a0)],
+                    'key': 'id'
+                },
+                'onUpdate': _0x26e6a8[_0x2ed169(0x1b2)],
+                'onDelete': _0x26e6a8[_0x2ed169(0x1b2)],
+                'allowNull': ![]
+            },
+            'createdAt': {
+                'type': sequelize_1[_0x2ed169(0x1b5)][_0x2ed169(0x1ad)],
+                'allowNull': ![]
+            },
+            'updatedAt': {
+                'type': sequelize_1[_0x2ed169(0x1b5)][_0x2ed169(0x1ad)],
+                'allowNull': ![]
+            }
+        });
+    },
+    'down': _0x535536 => {
+        const _0x5ed2e2 = _0x447513, _0x141b09 = {};
+        _0x141b09[_0x5ed2e2(0x1af)] = _0x5ed2e2(0x1a3) + 's';
+        const _0x2ec6c0 = _0x141b09;
+        return _0x535536[_0x5ed2e2(0x1ba)](_0x2ec6c0[_0x5ed2e2(0x1af)]);
+    }
+};
+function _0x3ca0() {
+    const _0x5839f7 = [
+        '9701910UUojsF',
+        'yuUBF',
+        'OaOOi',
+        '1589tLnFNF',
+        'defineProp',
+        'createTabl',
+        'WLJud',
+        'exports',
+        '185BLrKEo',
+        'UsersQueue',
+        '__esModule',
+        '10262232CNhtKu',
+        'ent',
+        'Queues',
+        'erty',
+        '48472iYmVkq',
+        'type',
+        '16328LdqCQx',
+        '15294zGvHXm',
+        'DATE',
+        'value',
+        'sJius',
+        '4186389cBqMOJ',
+        'INTEGER',
+        'rtlZh',
+        'allowNull',
+        '68aWDJiA',
+        'DataTypes',
+        'CASCADE',
+        'Users',
+        'sequelize',
+        'autoIncrem',
+        'dropTable',
+        '12230770PVHIFe',
+        'primaryKey'
+    ];
+    _0x3ca0 = function () {
+        return _0x5839f7;
+    };
+    return _0x3ca0();
+}

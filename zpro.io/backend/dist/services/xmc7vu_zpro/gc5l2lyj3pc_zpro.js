@@ -1,0 +1,155 @@
+'use strict';
+function _0x26d0(_0x4bee5b, _0x522b4d) {
+    const _0x48979a = _0x4fff();
+    return _0x26d0 = function (_0xd7284c, _0x4d831d) {
+        _0xd7284c = _0xd7284c - (-0x1 * -0x545 + -0x2 * 0x34 + -0x30c);
+        let _0x59df0e = _0x48979a[_0xd7284c];
+        return _0x59df0e;
+    }, _0x26d0(_0x4bee5b, _0x522b4d);
+}
+const _0xb7b788 = _0x26d0;
+(function (_0xffc8ff, _0x2954c6) {
+    const _0x33b0a9 = _0x26d0, _0x9001ca = _0xffc8ff();
+    while (!![]) {
+        try {
+            const _0x98ee9e = -parseInt(_0x33b0a9(0x1e3)) / (0x1c4b + -0xcc * 0x3 + -0x19e6) * (-parseInt(_0x33b0a9(0x1e7)) / (0x1528 + 0x2 * -0x5db + 0x4b8 * -0x2)) + parseInt(_0x33b0a9(0x1dd)) / (0x3 * -0x982 + -0x16d + -0xefb * -0x2) * (-parseInt(_0x33b0a9(0x1e0)) / (0x9c1 + 0x2 * 0x1c1 + -0xd3f)) + parseInt(_0x33b0a9(0x1e1)) / (-0xd * 0x2bb + -0xea8 + 0x4c * 0xa9) * (parseInt(_0x33b0a9(0x1f0)) / (0x1 * -0x2b9 + 0xf0a * 0x1 + -0xc4b)) + parseInt(_0x33b0a9(0x1f4)) / (-0x208b + -0xa9 * -0x37 + -0x3bd) * (parseInt(_0x33b0a9(0x1ec)) / (0xac2 + -0x2 * -0x133d + -0x3134)) + parseInt(_0x33b0a9(0x1d6)) / (0x1960 + -0x15fd + -0x11e * 0x3) + -parseInt(_0x33b0a9(0x1e2)) / (0x329 * 0x7 + -0x1 * -0xf95 + -0x1 * 0x25aa) + parseInt(_0x33b0a9(0x1ef)) / (0x1 * 0xd51 + -0x4f * 0x33 + 0x277) * (-parseInt(_0x33b0a9(0x1d2)) / (0x4d9 * -0x3 + -0x1635 + 0x24cc));
+            if (_0x98ee9e === _0x2954c6)
+                break;
+            else
+                _0x9001ca['push'](_0x9001ca['shift']());
+        } catch (_0x2a0a98) {
+            _0x9001ca['push'](_0x9001ca['shift']());
+        }
+    }
+}(_0x4fff, -0x17d2d7 + -0x701 * 0x389 + 0x3d9cdc));
+var __awaiter = this && this[_0xb7b788(0x1d4)] || function (_0x3ac9d4, _0x5d4f11, _0x47584e, _0x2c5ead) {
+        const _0x28c6dd = _0xb7b788, _0x172f3c = {
+                'nFdPM': function (_0x483b05, _0xd25df4) {
+                    return _0x483b05(_0xd25df4);
+                },
+                'GrZMS': function (_0xc02609, _0x478db0) {
+                    return _0xc02609 instanceof _0x478db0;
+                },
+                'QqfDw': function (_0x1c5246, _0x398d4f) {
+                    return _0x1c5246(_0x398d4f);
+                },
+                'dSWSg': _0x28c6dd(0x1f1)
+            };
+        function _0x6a6191(_0x36b54c) {
+            const _0x5aaa34 = _0x28c6dd;
+            return _0x172f3c[_0x5aaa34(0x1d9)](_0x36b54c, _0x47584e) ? _0x36b54c : new _0x47584e(function (_0x4093bd) {
+                const _0x8d7fc3 = _0x5aaa34;
+                _0x172f3c[_0x8d7fc3(0x1db)](_0x4093bd, _0x36b54c);
+            });
+        }
+        return new (_0x47584e || (_0x47584e = Promise))(function (_0x5e6075, _0x175cb5) {
+            const _0x4e9899 = _0x28c6dd, _0x3dadc2 = {
+                    'BtUSp': function (_0x57fc25, _0x4c64f4) {
+                        const _0x221637 = _0x26d0;
+                        return _0x172f3c[_0x221637(0x1de)](_0x57fc25, _0x4c64f4);
+                    },
+                    'bvbzp': _0x172f3c[_0x4e9899(0x1f3)]
+                };
+            function _0x4476ca(_0x13150d) {
+                const _0x24d22e = _0x4e9899;
+                try {
+                    _0x172f3c[_0x24d22e(0x1db)](_0x2968ea, _0x2c5ead[_0x24d22e(0x1df)](_0x13150d));
+                } catch (_0x2a24d6) {
+                    _0x172f3c[_0x24d22e(0x1db)](_0x175cb5, _0x2a24d6);
+                }
+            }
+            function _0x5ab612(_0x1007d6) {
+                const _0x44682c = _0x4e9899;
+                try {
+                    _0x3dadc2[_0x44682c(0x1ed)](_0x2968ea, _0x2c5ead[_0x3dadc2[_0x44682c(0x1da)]](_0x1007d6));
+                } catch (_0x22c89d) {
+                    _0x3dadc2[_0x44682c(0x1ed)](_0x175cb5, _0x22c89d);
+                }
+            }
+            function _0x2968ea(_0x35c042) {
+                const _0x3356c1 = _0x4e9899;
+                _0x35c042[_0x3356c1(0x1e6)] ? _0x3dadc2[_0x3356c1(0x1ed)](_0x5e6075, _0x35c042[_0x3356c1(0x1e9)]) : _0x3dadc2[_0x3356c1(0x1ed)](_0x6a6191, _0x35c042[_0x3356c1(0x1e9)])[_0x3356c1(0x1e5)](_0x4476ca, _0x5ab612);
+            }
+            _0x172f3c[_0x4e9899(0x1db)](_0x2968ea, (_0x2c5ead = _0x2c5ead[_0x4e9899(0x1d5)](_0x3ac9d4, _0x5d4f11 || []))[_0x4e9899(0x1df)]());
+        });
+    }, __importDefault = this && this[_0xb7b788(0x1ea) + _0xb7b788(0x1dc)] || function (_0x2d14c2) {
+        const _0xf063d5 = _0xb7b788;
+        return _0x2d14c2 && _0x2d14c2[_0xf063d5(0x1e4)] ? _0x2d14c2 : { 'default': _0x2d14c2 };
+    };
+function _0x4fff() {
+    const _0x486bb0 = [
+        'default',
+        'GrZMS',
+        'bvbzp',
+        'nFdPM',
+        'fault',
+        '154422LeDiBo',
+        'QqfDw',
+        'next',
+        '36zQNHFI',
+        '8351305KgfjzV',
+        '14220550PMuijZ',
+        '3dhdHvE',
+        '__esModule',
+        'then',
+        'done',
+        '197968yjkiCg',
+        'erty',
+        'value',
+        '__importDe',
+        'ls/TodoLis',
+        '13410248rzwpyI',
+        'BtUSp',
+        '../../mode',
+        '11PYMMXJ',
+        '6LvLYQV',
+        'throw',
+        'tZPRO',
+        'dSWSg',
+        '7TZKJuu',
+        'xnEtv',
+        '17417988adlHaH',
+        'defineProp',
+        '__awaiter',
+        'apply',
+        '4924890OKYvhE',
+        'create'
+    ];
+    _0x4fff = function () {
+        return _0x486bb0;
+    };
+    return _0x4fff();
+}
+const _0x502bb6 = {};
+_0x502bb6[_0xb7b788(0x1e9)] = !![], Object[_0xb7b788(0x1d3) + _0xb7b788(0x1e8)](exports, _0xb7b788(0x1e4), _0x502bb6);
+const TodoListZPRO_1 = __importDefault(require(_0xb7b788(0x1ee) + _0xb7b788(0x1eb) + _0xb7b788(0x1f2))), CreateTodoListService = ({
+        name: _0x45f834,
+        description: _0xadaf7d,
+        limitDate: _0x5fc6bd,
+        owner: _0x217f3d,
+        ownerId: _0x2f9408,
+        status: _0xb6212b,
+        priority: _0x2b1d94,
+        comments: _0x38c7e3,
+        userId: _0x273d6f,
+        tenantId: _0x387e68
+    }) => __awaiter(void (-0x86 * -0x2 + -0x8c4 + 0x7b8), void (-0xe1f + 0x1b01 + -0xc2 * 0x11), void (-0x162 + -0x26c9 + 0x282b), function* () {
+        const _0x165470 = _0xb7b788, _0x5e8eb2 = {
+                'xnEtv': function (_0x12d72a, _0x3b9e60) {
+                    return _0x12d72a(_0x3b9e60);
+                }
+            }, _0x116a90 = yield TodoListZPRO_1[_0x165470(0x1d8)][_0x165470(0x1d7)]({
+                'name': _0x45f834,
+                'description': _0xadaf7d,
+                'limitDate': _0x5fc6bd,
+                'owner': _0x217f3d,
+                'ownerId': _0x2f9408,
+                'status': _0xb6212b,
+                'priority': _0x2b1d94,
+                'comments': _0x38c7e3,
+                'userId': _0x273d6f,
+                'tenantId': _0x5e8eb2[_0x165470(0x1d1)](Number, _0x387e68)
+            });
+        return _0x116a90;
+    });
+exports[_0xb7b788(0x1d8)] = CreateTodoListService;

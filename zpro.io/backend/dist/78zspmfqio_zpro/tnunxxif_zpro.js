@@ -1,0 +1,132 @@
+'use strict';
+function _0x72b8() {
+    const _0x308355 = [
+        'value',
+        'ath',
+        'jRAVH',
+        '11755PwkfcJ',
+        'convertPng',
+        '45778tgAgtm',
+        '\x20does\x20not\x20',
+        '284463hYJbGs',
+        'end',
+        '1318765bfFlDH',
+        'rhsfh',
+        'mpeg',
+        'exist:\x20',
+        'staller/ff',
+        '1359712IMdEWR',
+        'image2',
+        'message',
+        '__importDe',
+        'erty',
+        'yBWqs',
+        '@ffmpeg-in',
+        ':\x20Encoding',
+        'defineProp',
+        '__esModule',
+        'yQVVX',
+        'Input\x20file',
+        'error',
+        '1138560upnONV',
+        'ToJpeg',
+        'setFfmpegP',
+        'logger',
+        'peg',
+        '80ELMrvu',
+        'output',
+        'inputForma',
+        'fault',
+        'ro/wpchmuc',
+        'outputForm',
+        'run',
+        ':::\x20Z-PRO\x20',
+        'fluent-ffm',
+        'uOzqn',
+        '78RNTenb',
+        '312bhyGJD',
+        ':::\x20ZDG\x20::',
+        '4269EnzWwt',
+        'default',
+        'path',
+        'zFaDJ',
+        'Zsbmg',
+        '\x20Error:\x20',
+        'VURFO',
+        '../6sf3_zp',
+        'existsSync',
+        '_zpro',
+        'mjpeg'
+    ];
+    _0x72b8 = function () {
+        return _0x308355;
+    };
+    return _0x72b8();
+}
+const _0x19c92d = _0x4757;
+(function (_0x5e49a2, _0x40ab6b) {
+    const _0x3b410c = _0x4757, _0x21bc7a = _0x5e49a2();
+    while (!![]) {
+        try {
+            const _0x2ac5e1 = -parseInt(_0x3b410c(0x18e)) / (0x101 * -0x5 + 0x1819 + 0x13 * -0x101) + parseInt(_0x3b410c(0x17b)) / (-0x135 * -0x6 + 0x1 * -0x2485 + 0x42f * 0x7) * (-parseInt(_0x3b410c(0x17e)) / (0x5 * 0x29a + 0x5c * -0x3a + 0x7d9)) + -parseInt(_0x3b410c(0x17c)) / (-0x25a5 + 0x28e + 0x2b * 0xd1) * (-parseInt(_0x3b410c(0x18c)) / (0x416 * -0x2 + 0x10c9 * 0x1 + -0x898)) + parseInt(_0x3b410c(0x16c)) / (0x231e + -0x7ff + -0x7 * 0x3df) + -parseInt(_0x3b410c(0x192)) / (-0x385 * 0x8 + -0x1 * 0x224b + 0x3e7a) + -parseInt(_0x3b410c(0x197)) / (-0x226 * -0x4 + -0x1 * -0x1a1e + -0x22ae) + -parseInt(_0x3b410c(0x190)) / (0x20f * 0xa + -0xc * 0x128 + -0x6ad) * (-parseInt(_0x3b410c(0x171)) / (-0x1 * 0x1d6f + 0x4d8 * 0x7 + -0x46f));
+            if (_0x2ac5e1 === _0x40ab6b)
+                break;
+            else
+                _0x21bc7a['push'](_0x21bc7a['shift']());
+        } catch (_0x316f4d) {
+            _0x21bc7a['push'](_0x21bc7a['shift']());
+        }
+    }
+}(_0x72b8, 0x1 * 0x440f5 + -0xbd3 * 0x59 + -0x6 * -0x6635));
+var __importDefault = this && this[_0x19c92d(0x19a) + _0x19c92d(0x174)] || function (_0x22885d) {
+    const _0x426b97 = _0x19c92d;
+    return _0x22885d && _0x22885d[_0x426b97(0x1a0)] ? _0x22885d : { 'default': _0x22885d };
+};
+function _0x4757(_0x19a730, _0x4847f9) {
+    const _0x269059 = _0x72b8();
+    return _0x4757 = function (_0x5e4653, _0x3c5535) {
+        _0x5e4653 = _0x5e4653 - (0x1ace + -0x552 * 0x6 + 0x688);
+        let _0xa2aa58 = _0x269059[_0x5e4653];
+        return _0xa2aa58;
+    }, _0x4757(_0x19a730, _0x4847f9);
+}
+const _0x196c24 = {};
+_0x196c24[_0x19c92d(0x189)] = !![], Object[_0x19c92d(0x19f) + _0x19c92d(0x19b)](exports, _0x19c92d(0x1a0), _0x196c24), exports[_0x19c92d(0x18d) + _0x19c92d(0x16d)] = void (-0x115 * -0x5 + -0x4b * -0x59 + -0x2 * 0xfbe);
+const fluent_ffmpeg_1 = __importDefault(require(_0x19c92d(0x179) + _0x19c92d(0x170))), ffmpeg_1 = require(_0x19c92d(0x19d) + _0x19c92d(0x196) + _0x19c92d(0x194)), fs_1 = __importDefault(require('fs')), wpchmuc_zpro_1 = require(_0x19c92d(0x185) + _0x19c92d(0x175) + _0x19c92d(0x187)), convertPngToJpeg = (_0x3e1e3f, _0x51db49) => {
+        const _0xbf1aca = _0x19c92d, _0x5f64ac = {
+                'VURFO': function (_0x541f7a) {
+                    return _0x541f7a();
+                },
+                'jRAVH': function (_0x43408d, _0x25f793) {
+                    return _0x43408d(_0x25f793);
+                },
+                'uOzqn': function (_0x2ef7ee, _0x318d03) {
+                    return _0x2ef7ee(_0x318d03);
+                },
+                'Zsbmg': _0xbf1aca(0x198),
+                'yQVVX': _0xbf1aca(0x188),
+                'rhsfh': _0xbf1aca(0x16b),
+                'yBWqs': _0xbf1aca(0x191)
+            };
+        return new Promise((_0x4381f1, _0x736d08) => {
+            const _0x4ca0d1 = _0xbf1aca, _0xf2247f = {
+                    'zFaDJ': function (_0x14d156, _0x4eae66) {
+                        const _0xf47234 = _0x4757;
+                        return _0x5f64ac[_0xf47234(0x18b)](_0x14d156, _0x4eae66);
+                    }
+                };
+            fluent_ffmpeg_1[_0x4ca0d1(0x17f)][_0x4ca0d1(0x16e) + _0x4ca0d1(0x18a)](ffmpeg_1[_0x4ca0d1(0x180)]);
+            if (!fs_1[_0x4ca0d1(0x17f)][_0x4ca0d1(0x186)](_0x3e1e3f)) {
+                const _0x254189 = _0x4ca0d1(0x16a) + _0x4ca0d1(0x18f) + _0x4ca0d1(0x195) + _0x3e1e3f;
+                return wpchmuc_zpro_1[_0x4ca0d1(0x16f)][_0x4ca0d1(0x16b)](_0x254189), _0x5f64ac[_0x4ca0d1(0x17a)](_0x736d08, new Error(_0x254189));
+            }
+            (0x2 * -0xae5 + -0x217c + 0x3746, fluent_ffmpeg_1[_0x4ca0d1(0x17f)])(_0x3e1e3f)[_0x4ca0d1(0x173) + 't'](_0x5f64ac[_0x4ca0d1(0x182)])[_0x4ca0d1(0x172)](_0x51db49)[_0x4ca0d1(0x176) + 'at'](_0x5f64ac[_0x4ca0d1(0x1a1)])['on'](_0x5f64ac[_0x4ca0d1(0x193)], _0x129929 => {
+                const _0x5ba6e5 = _0x4ca0d1;
+                wpchmuc_zpro_1[_0x5ba6e5(0x16f)][_0x5ba6e5(0x16b)](_0x5ba6e5(0x178) + _0x5ba6e5(0x17d) + _0x5ba6e5(0x19e) + _0x5ba6e5(0x183) + _0x129929[_0x5ba6e5(0x199)]), _0xf2247f[_0x5ba6e5(0x181)](_0x736d08, _0x129929);
+            })['on'](_0x5f64ac[_0x4ca0d1(0x19c)], () => {
+                const _0xcbce02 = _0x4ca0d1;
+                _0x5f64ac[_0xcbce02(0x184)](_0x4381f1);
+            })[_0x4ca0d1(0x177)]();
+        });
+    };
+exports[_0x19c92d(0x18d) + _0x19c92d(0x16d)] = convertPngToJpeg;
